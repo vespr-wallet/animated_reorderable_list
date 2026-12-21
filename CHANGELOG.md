@@ -6,6 +6,7 @@
 - Example dependencies: `flutter_lints` ^2.0.0 → ^6.0.0 and `cupertino_icons` ^1.0.2 → ^2.0.0 (both lint- and build-clean, no code changes), and the example lockfile is refreshed (`freezed` 4.0.3, `analyzer` 14.7.0 and their transitive packages; `material_ui` 1.11.1 / `cupertino_ui` 1.1.7 were already locked). The library is unchanged.
 - Example lockfile: `material_ui` 1.12.0 (was 1.11.1). The library is unchanged.
 - Example lockfile: `material_ui` 1.13.0 (was 1.12.0) and `cupertino_ui` 1.1.8 (was 1.1.7). The library is unchanged.
+- Example lockfile: `material_ui` 1.14.0 (was 1.13.0), `analyzer` 14.8.0 (was 14.7.0) and `_fe_analyzer_shared` 112.0.0 (was 111.0.0). The library is unchanged.
 
 ## 2.1.0
 
